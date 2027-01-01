@@ -1,4 +1,4 @@
-# Entrio — Local AI Invoice Processing Agent
+# Entrio - Local AI Invoice Processing Agent
 
 **Turn invoice PDFs into structured data, review them with AI, and send approved records directly to Google Sheets.**
 
