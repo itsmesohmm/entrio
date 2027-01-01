@@ -1,0 +1,9 @@
+
+crewai
+pymupdf
+python-dotenv
+pydantic
+requests
+streamlit
+gspread
+google-auth

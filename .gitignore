@@ -1,0 +1,20 @@
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+credentials.json
+*.json.key
+
+# Local database
+entrio.db
+
+# Local invoice documents
+documents/
+
+# Editor files
+.vscode/
+.idea/
